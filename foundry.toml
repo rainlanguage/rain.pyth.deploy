@@ -28,6 +28,7 @@ forge-std = "1.17.0"
 "rain-pyth" = "0.1.11"
 "rain-math-float" = "0.3.13"
 "rain-intorastring" = "0.1.5"
+"rain-string" = "0.3.11"
 
 [soldeer]
 recursive_deps = false

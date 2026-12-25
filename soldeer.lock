@@ -1,0 +1,48 @@
+[[dependencies]]
+name = "@openzeppelin-contracts"
+version = "5.7.0"
+url = "https://soldeer-revisions.s3.amazonaws.com/@openzeppelin-contracts/5_7_0_29-07-2026_19:34:46_contracts.zip"
+checksum = "fe08a24bc34334b2976c6ad69a0d74bdfa63de8a5c8528579060f25a11fb5cd5"
+integrity = "3e13bc4d96bdef6e35f6b1e0dc0e455843a958edc597750dff20ca50295b767d"
+
+[[dependencies]]
+name = "@pythnetwork-pyth-sdk-solidity"
+version = "4.3.1"
+url = "https://soldeer-revisions.s3.amazonaws.com/@pythnetwork-pyth-sdk-solidity/4_3_1_12-11-2025_06:58:23_pyth-sdk-solidity.zip"
+checksum = "1685d4891bf8df82cff37e1c3699e62854e33f92c0c3cb3e1ce3a8afa9e56b43"
+integrity = "0f2a99b64bc29a7925eb7026a5ef764e220c6c70ae9f3f2fbf11c2447c899cb5"
+
+[[dependencies]]
+name = "forge-std"
+version = "1.17.0"
+url = "https://soldeer-revisions.s3.amazonaws.com/forge-std/1_17_0_01-10-2026_10:59:49_forge-std-1.17.zip"
+checksum = "a77ad38d5fbef0ec10d1f4d191698e5fbaa2bffbee5d1aced91a39da5e9b908c"
+integrity = "fa706c8a7caf3426c90f75e6aafa3224b0a6c899b490800cf6944e4ec42f9344"
+
+[[dependencies]]
+name = "rain-intorastring"
+version = "0.1.5"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-intorastring/0_1_5_18-11-2026_18:59:17_rain.zip"
+checksum = "88142790d681d824015ff88c4414b16027975b7c8aef3230fd8701b360f3330d"
+integrity = "cde0233ecd88f7cc2a1df05a40c6a8b4b123ce8894dbacbf5e8d3afba2666873"
+
+[[dependencies]]
+name = "rain-math-float"
+version = "0.3.13"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-math-float/0_3_13_17-11-2026_20:38:11_rain.math.zip"
+checksum = "ae2fddecf250cb2718636e05e6511e70228bd8811a3303506efa9bb0af19934e"
+integrity = "e0b9cfd9cf19f826b996724a61b078eea9f341183a4cd8f0a8c4e4a5599f7e8c"
+
+[[dependencies]]
+name = "rain-pyth"
+version = "0.1.11"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-pyth/0_1_11_03-12-2026_13:08:59_rain.zip"
+checksum = "6a94b42085f726b5702baf34c4bf6e054ebed347b4ef6e3076df2b08d02a5eef"
+integrity = "2e1ae48ee615612dfaee6cd88265538ded3a13b5dc1a7bd21b3554de025cbfc7"
+
+[[dependencies]]
+name = "rain-vats"
+version = "0.2.43"
+url = "https://soldeer-revisions.s3.amazonaws.com/rain-vats/0_2_43_25-12-2026_13:43:06_rain.zip"
+checksum = "c9008becc7bc0295db348928231e17f9901f479f19edc8730306532798cb8500"
+integrity = "e48e545c9464c5607fdcaf61a4066d518e2cb35e009503097bcf9bf29844cd7a"
